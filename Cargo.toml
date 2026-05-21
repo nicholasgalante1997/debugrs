@@ -9,7 +9,7 @@ repository = "https://github.com/nicholasgalante1997/debugrs"
 documentation = "https://docs.rs/debugrs"
 
 [dependencies]
-rand = "0.9.1"
+rand = "0.9.3"
 dotenv = "0.15"
 emojis = "0.6.4"
 regex = "1.5"
